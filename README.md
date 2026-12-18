@@ -11,7 +11,7 @@ This repo is my personal setup, shared so that anyone can read it, copy it and a
 |---|---|---|
 | [`agents/`](agents/) | Subagents with a narrow job (implementation, review, issues, docs research) | `~/.claude/agents/` |
 | [`skills/`](skills/) | Reusable procedures that Claude loads when a task needs them | `~/.claude/skills/` |
-| [`rules/`](rules/) | Global rules and conventions (my `CLAUDE.md`) | `~/.claude/` |
+| [`rules/`](rules/) | Global rules: `CLAUDE.md`, Git conventions, comments | `~/.claude/` (`CLAUDE.md`) and `~/.claude/rules/` (the rest) |
 
 The agents and skills are written in English, and they answer in Italian.
 
@@ -37,7 +37,14 @@ The agents and skills are written in English, and they answer in Italian.
 
 ### Rules
 
-[`rules/CLAUDE.md`](rules/CLAUDE.md) holds my global rules: how a new project starts (`README.md`, `CLAUDE.md`, `.gitignore`), no commits or PRs unless I ask, prefer no-build solutions, and the traps of Windows PowerShell 5.1.
+Rules are loaded in **every** session; skills only when a task needs them. So conventions that apply
+all the time live here.
+
+| File | What it says |
+|---|---|
+| [`rules/CLAUDE.md`](rules/CLAUDE.md) | My global instructions: how a new project starts (`README.md`, `CLAUDE.md`, `.gitignore`), prefer no-build solutions, the traps of Windows PowerShell 5.1. Goes in `~/.claude/CLAUDE.md`. |
+| [`rules/git.md`](rules/git.md) | Branch names, commit titles (Conventional Commits + ticket), draft PRs with checkbox descriptions, no force-push, nothing pushed unless I ask. |
+| [`rules/comments.md`](rules/comments.md) | Comments explain the *why*, never the history of the code; no commented-out code; TODOs carry a ticket. |
 
 ## The flow
 
