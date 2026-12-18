@@ -2,22 +2,20 @@
 
 The agents, skills and rules I use every day with [Claude Code](https://claude.com/claude-code).
 
-I use Claude Code as a pair programmer on web apps (C# / .NET, vanilla JS) and on games in Unity.
+I use Claude Code as a pair programmer on web apps (C# / .NET, JavaScript).
 This repo is my personal setup, shared so that anyone can read it, copy it and adapt it.
 
 ## What's inside
 
 | Folder | Contents | Goes in |
 |---|---|---|
-| [`agents/`](agents/) | Subagents with a narrow job (research, review, ...) | `~/.claude/agents/` |
+| [`agents/`](agents/) | Subagents with a narrow job (implementation, review, issues, docs research) | `~/.claude/agents/` |
 | [`skills/`](skills/) | Reusable procedures that Claude loads when a task needs them | `~/.claude/skills/` |
 | [`rules/`](rules/) | Global rules and conventions (my `CLAUDE.md`) | `~/.claude/` |
 
 The agents and skills are written in English, and they answer in Italian.
 
 ### Agents
-
-**Web development** (the `a-` agents)
 
 | Agent | Model | What it does |
 |---|---|---|
@@ -26,13 +24,6 @@ The agents and skills are written in English, and they answer in Italian.
 | [`a-reader`](agents/a-reader.md) | Sonnet | Maps the code involved in an issue once, and writes a self-contained handoff file. |
 | [`a-story`](agents/a-story.md) | Sonnet | Writes GitHub issues (User Story, Bug, Chore) from the team templates, and asks instead of guessing. |
 | [`a-doc`](agents/a-doc.md) | Sonnet | Researches official documentation (Microsoft Learn, library docs, GitHub) and returns sourced answers. |
-
-**Unity** (the `u-` agents)
-
-| Agent | Model | What it does |
-|---|---|---|
-| [`u-review`](agents/u-review.md) | Sonnet | Reviews C# changes **and** the editor side (scenes, prefabs, Inspector values, Project Settings, Console log) to find why something does not work in game. |
-| [`u-ricerca`](agents/u-ricerca.md) | Sonnet | Finds Unity docs, tutorials and free assets for the Unity version in use, with the offer date verified. |
 
 ### Skills
 
